@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-https://raw.githubusercontent.com/codingmahindra/codingmahindra/main/assets/banner.gif
+  <img src="https://raw.githubusercontent.com/codingmahindra/codingmahindra/main/assets/banner.gif" width="100%">
 </p>
 
 ---
