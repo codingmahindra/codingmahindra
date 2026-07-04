@@ -89,7 +89,7 @@ Git • GitHub • Maven • Eclipse • IntelliJ IDEA • VS Code
 
 > Replace `codingmahindra` if your username changes.
 
-![Stats](https://github-readme-stats.vercel.app/api?username=codingmahindra&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=codingmahindra&show_icons=true&theme=github_dark)
 
 ![Streak](https://streak-stats.demolab.com?user=codingmahindra&theme=tokyonight)
 
