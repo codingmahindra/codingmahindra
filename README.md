@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=codingmahindra&theme=algolia&margin-w=10"/>
+https://raw.githubusercontent.com/codingmahindra/codingmahindra/main/assets/banner.gif
 </p>
 
 ---
