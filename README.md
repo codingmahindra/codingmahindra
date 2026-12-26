@@ -10,6 +10,7 @@ Open to Java Developer, Backend Developer and Full Stack Developer opportunities
 
 | Repository | What you will find |
 | --- | --- |
+| [Hospital Management System](https://github.com/codingmahindra/hospital-management-system) | AI-assisted Java 21 Spring Boot appointment API with JWT, role-based access, JPA, Swagger, Docker and Maven CI. |
 | [Spring MVC](https://github.com/codingmahindra/springmvc) | Spring MVC web applications, Maven projects and Java 8 features including Stream API and functional interfaces. |
 | [MySQL Practice](https://github.com/codingmahindra/mysql_complete_queries) | SQL queries, constraints, filtering, sorting, foreign keys and window functions. |
 | [Java Programs](https://github.com/codingmahindra/Java_programs_practice) | Core Java programming practice. |
