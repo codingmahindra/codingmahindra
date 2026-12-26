@@ -58,3 +58,9 @@ These are project experience highlights; the linked repositories are the public 
 - Based in Hyderabad, India; open to relocation
 
 I welcome opportunities to learn, collaborate and contribute to Java backend projects.
+
+
+## Recruiter quick links
+
+- [Versioned hospital demo release](https://github.com/codingmahindra/hospital-management-system/releases/tag/v0.1.0-demo.1) — source archives and release notes.
+- [Latest verified integration and Docker CI run](https://github.com/codingmahindra/hospital-management-system/actions/runs/51955981034) — automated evidence of the demo workflow.
